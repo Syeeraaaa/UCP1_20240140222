@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Formulir Pendaftaran</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <script>
+            function Submit() {
+                alert("Data kamu berhasil disimpan")
+            }
+        </script>
+    <H1>Formulir untuk anggota baru</H1>
+    <p>Silahkan isi formulir ini jika kamu ingin mendaftar sebagai anggota baru</p>
+    <form>
+        <fieldset>
+            <legend>Formulir Pendaftaran Anggota Baru</legend>
+            <p>Nama: <input type="text" name="nama"></p>
+            <p>Email: <input type="text" name="email"></p>
+            <p>Bidang yang diminati: <br>
+                <input type="checkbox" name="minat1" value="Coding"> Coding <br>
+                <input type="checkbox" name="minat2" value="BasisData"> Data Analisis <br>
+            </p>
+            <button onclick="Submit()" type="submit" value="Submit">Submit</button>
+        </fieldset>
+    </form>
+    <br>
+    <button class="back"><a href="index.html">Home</a></button>
+</body>
+</html>
